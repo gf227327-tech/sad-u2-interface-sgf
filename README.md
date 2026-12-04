@@ -1,7 +1,6 @@
-================================================================================
+
 TRABALHO PRÁTICO DA U2 — INTERFACE DO SGF (SISTEMAS DE APOIO À DECISÃO)
 Universidade Católica do Salvador (UCSAL) — Semestre 2026.2
-================================================================================
 
 1. EQUIPE E INTEGRANTES
 - Equipe: Micaela e Guilherme
